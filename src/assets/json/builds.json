@@ -1,0 +1,210 @@
+[
+    {
+        "warframe": "Chroma Prime",
+        "currentLevel": 30,
+        "helminthAbility": {
+            "name": "Shock",
+            "slot": 1
+        },
+        "auraSlot": {
+            "polarity": "Madurai",
+            "modName": "Sprint Boost",
+            "currentRank": 5,
+            "explanation": "Recommended by profit-taker.com."
+        },
+        "generalSlots": [
+            {
+                "position": 1,
+                "polarity": "Naramon",
+                "modName": "Vigorous Swap",
+                "currentRank": 7,
+                "explanation": "Gives damage boost after swapping from Balla Zaw to Secondary Weapon."
+            },
+            {
+                "position": 2,
+                "polarity": "Madurai",
+                "modName": null,
+                "currentRank": null,
+                "explanation": null
+            },
+            {
+                "position": 3,
+                "polarity": null,
+                "modName": "Shock Trooper",
+                "currentRank": 3,
+                "explanation": "Used for Magnetic damage."
+            },
+            {
+                "position": 4,
+                "polarity": null,
+                "modName": "Umbral Intensify",
+                "currentRank": 7,
+                "explanation": "Used for ability strength so that the damage boost from Vex armor is stronger."
+            },
+            {
+                "position": 5,
+                "polarity": "Madurai",
+                "modName": "Primed Continuity",
+                "currentRank": 7,
+                "explanation": "Used to make Vex Armor last longer."
+            },
+            {
+                "position": 6,
+                "polarity": null,
+                "modName": "Blind Rage",
+                "currentRank": 7,
+                "explanation": "Used to make the damage boost from Vex Armor stronger."
+            },
+            {
+                "position": 7,
+                "polarity": null,
+                "modName": "Umbral Vitality",
+                "currentRank": 7,
+                "explanation": "I assume it's used alongside Umbral Intensify for the set buff. (Unsure what the set buff is though)."
+            },
+            {
+                "position": 8,
+                "polarity": "Naramon",
+                "modName": "Flow",
+                "currentRank": 5,
+                "explanation": "I assume it's used in conjunction with the Madurai Operator skill for a even bigger damage increase."
+            }
+        ]
+    },
+    {
+        "warframe": "Rhino",
+        "currentLevel": 30,
+        "auraSlot": {
+            "polarity": "Madurai",
+            "modName": "Dreamer's Bond",
+            "currentRank": 5,
+            "explanation": "Gives a bunch of mod capacity due to the matching polarity."
+        },
+        "generalSlots": [
+            {
+                "position": 1,
+                "polarity": "Varazin",
+                "modName": "Catalyzing Shields",
+                "currentRank": 3,
+                "explanation": "For Shield-gating"
+            },
+            {
+                "position": 2,
+                "polarity": null,
+                "modName": "Flow",
+                "currentRank": 5,
+                "explanation": "Just like having more energy."
+            },
+            {
+                "position": 3,
+                "polarity": null,
+                "modName": "Streamline",
+                "currentRank": 5,
+                "explanation": "More iron-skins allow me to live longer by providing more invulnerability frames."
+            },
+            {
+                "position": 4,
+                "polarity": null,
+                "modName": "Blind Rage",
+                "currentRank": 7,
+                "explanation": "Boosts the strength of Roar."
+            },
+            {
+                "position": 5,
+                "polarity": "Varazin",
+                "modName": "Rolling Guard",
+                "currentRank": 7,
+                "explanation": "Provides invulnerability frames to aid in shield-gating and overall survivability."
+            },
+            {
+                "position": 6,
+                "polarity": null,
+                "modName": "Fast Deflection",
+                "currentRank": 5,
+                "explanation": "Reduces shield recharge delay to aid in shield-gating."
+            },
+            {
+                "position": 7,
+                "polarity": null,
+                "modName": "Equilibrium",
+                "currentRank": 7,
+                "explanation": "Provides more sustain from health orbs and more energy."
+            },
+            {
+                "position": 8,
+                "polarity": null,
+                "modName": "Intensify",
+                "currentRank": 5,
+                "explanation": "Boosts the strength of Roar."
+            }
+        ]
+    },
+    {
+        "warframe": "Volt Prime",
+        "currentLevel": 30,
+        "auraSlot": {
+            "polarity": "Madurai",
+            "modName": "Steel Charge",
+            "currentRank": 5,
+            "explanation": "Gives a bunch of capacity since it shares the same polarity."
+        },
+        "generalSlots": [
+            {
+                "position": 1,
+                "polarity": "Naramon",
+                "modName": "Flow",
+                "currentRank": 5,
+                "explanation": "More energy is always good."
+            },
+            {
+                "position": 2,
+                "polarity": null,
+                "modName": "Intensify",
+                "currentRank": 5,
+                "explanation": "Boosts the strength of Speed."
+            },
+            {
+                "position": 3,
+                "polarity": null,
+                "modName": null,
+                "currentRank": null,
+                "explanation": null
+            },
+            {
+                "position": 4,
+                "polarity": null,
+                "modName": null,
+                "currentRank": null,
+                "explanation": null
+            },
+            {
+                "position": 5,
+                "polarity": "Madurai",
+                "modName": "Blind Rage",
+                "currentRank": 7,
+                "explanation": "Used to make the damage boost Speed."
+            },
+            {
+                "position": 6,
+                "polarity": "Madurai",
+                "modName": "Continuity",
+                "currentRank": 5,
+                "explanation": "Used to make Speed and Shock Armor last longer."
+            },
+            {
+                "position": 7,
+                "polarity": null,
+                "modName": "Equilibrium",
+                "currentRank": 7,
+                "explanation": "Provides more sustain from health orbs and more energy."
+            },
+            {
+                "position": 8,
+                "polarity": null,
+                "modName": "Streamline",
+                "currentRank": 5,
+                "explanation": "More Abilities"
+            }
+        ]
+    }
+]

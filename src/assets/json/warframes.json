@@ -1,0 +1,56 @@
+[
+    {
+        "name": "Chroma Prime",
+        "health": [270, 370],
+        "shields": [270, 370],
+        "armor": 450,
+        "energy": [200, 300],
+        "startingEnergy": 100,
+        "sprintSpeed": 1,
+        "auraPolarity": "Madurai",
+        "exilusPolarity": null,
+        "passive": "Wings sprout for an additional jump and bullet jumps",
+        "abilities": [
+            "Spectral Scream",
+            "Elemental Ward",
+            "Vex Armor",
+            "Effigy"
+        ]
+    },
+    {
+        "name": "Rhino",
+        "health": [270, 370],
+        "shields": [455, 555],
+        "armor": 240,
+        "energy": [100, 150],
+        "startingEnergy": 50,
+        "sprintSpeed": 0.95,
+        "auraPolarity": "Madurai",
+        "exilusPolarity": null,
+        "passive": "Emit a shockwave dealing 100 damage after landing from a great height.",
+        "abilities": [
+            "Rhino Charge",
+            "Iron Skin",
+            "Roar",
+            "Rhino Stomp"
+        ]
+    },
+    {
+        "name": "Volt Prime",
+        "health": [270, 370],
+        "shields": [455, 555],
+        "armor": 135,
+        "energy": [200, 300],
+        "startingEnergy": 125,
+        "sprintSpeed": 1,
+        "auraPolarity": "Madurai",
+        "exilusPolarity": null,
+        "passive": "Grounded movement generates an electrical charge building up 1000 Damage per meter that is unleashed with the next attack.",
+        "abilities": [
+            "Shock",
+            "Speed",
+            "Electric Shield",
+            "Discharge"
+        ]
+    }
+]

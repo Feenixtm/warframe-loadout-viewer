@@ -1,0 +1,174 @@
+[
+    {
+        "name": "Blind Rage",
+        "description": "+99% Ability Strength\n-55% Ability Efficiency",
+        "category": "Warframe",
+        "rankZeroDrain": 6,
+        "totalRanks": 10,
+        "polarity": "Madurai",
+        "rarity": "Rare",
+        "image": "BlindRage.png"
+    },
+    {
+        "name": "Catalyzing Shields",
+        "description": "x0.20 Max Shield\nCapacity\n1.33s Full Shield Gate\nimmunity duration",
+        "category": "Warframe",
+        "rankZeroDrain": 10,
+        "totalRanks": 3,
+        "polarity": "Varazin",
+        "rarity": "Rare",
+        "image": "CatalyzingShields.png"
+    },
+    {
+        "name": "Continuity",
+        "description": "+30% Ability Duration",
+        "category": "Warframe",
+        "rankZeroDrain": 2,
+        "totalRanks": 5,
+        "polarity": "Madurai",
+        "rarity": "Rare",
+        "image": "Continuity.png"
+    },
+    {
+        "name": "Dreamer's Bond",
+        "description": "Squad receives +0.3\nEnergy Regen/s and +1.5\nHealth Regen/s",
+        "category": "Aura",
+        "rankZeroDrain": 2,
+        "totalRanks": 5,
+        "polarity": "Any",
+        "rarity": "Uncommon",
+        "image": "DreamersBond.jpg"
+    },
+    {
+        "name": "Equilibrium",
+        "description": "Health pickups give\n+110% Energy. Energy\npickups give +110%\nHealth.",
+        "category": "Warframe",
+        "rankZeroDrain": 4,
+        "totalRanks": 10,
+        "polarity": "Naramon",
+        "rarity": "Uncommon",
+        "image": "Equilibrium.webp"
+    },
+    {
+        "name": "Fast Deflection",
+        "description": "+90% Shield Recharge\n-45% Shield Recharge\nDelay",
+        "category": "Warframe",
+        "rankZeroDrain": 2,
+        "totalRanks": 5,
+        "polarity": "Varazin",
+        "rarity": "Uncommon",
+        "image": "FastDeflection.png"
+    },
+    {
+        "name": "Flow",
+        "description": "+100% Energy Max",
+        "category": "Warframe",
+        "rankZeroDrain": 4,
+        "totalRanks": 5,
+        "polarity": "Naramon",
+        "rarity": "Rare",
+        "image": "Flow.png"
+    },
+    {
+        "name": "Intensify",
+        "description": "+30% Ability Strength",
+        "category": "Warframe",
+        "rankZeroDrain": 6,
+        "totalRanks": 5,
+        "polarity": "Madurai",
+        "drain": 11,
+        "rarity": "Rare",
+        "image": "Intensify.png"
+    },
+    {
+        "name": "Primed Continuity",
+        "description": "+55% Ability Duration",
+        "category": "Warframe",
+        "rankZeroDrain": 4,
+        "totalRanks": 10,
+        "polarity": "Madurai",
+        "rarity": "Rare",
+        "image": "Continuity.png"
+    },
+    {
+        "name": "Rolling Guard",
+        "description": "On Dodge:\nBecome invulnerable for\n3s and remove all Status\nEffects. 7s cooldown.",
+        "category": "Warframe",
+        "rankZeroDrain": 2,
+        "totalRanks": 10,
+        "polarity": "Varazin",
+        "rarity": "Rare",
+        "image": "RollingGuard.webp"
+    },
+    {
+        "name": "Shock Trooper",
+        "description": "Shock Augment: Hold to\ncast will grant all allies\nwithin 15m an additional\n100% Electricity\nDamage to their attacks\n for 40s.",
+        "category": "Warframe",
+        "rankZeroDrain": 6,
+        "totalRanks": 3,
+        "polarity": "Zenurik",
+        "rarity": "Rare",
+        "image": "ShockTrooper.png"
+    },
+    {
+        "name": "Sprint Boost",
+        "description": "Squad receives +15%\nSprint Speed",
+        "category": "Aura",
+        "rankZeroDrain": 2,
+        "totalRanks": 5,
+        "polarity": "Naramon",
+        "rarity": "Uncommon",
+        "image": "SprintBoost.png"
+    },
+    {
+        "name": "Steel Charge",
+        "description": "Melee Weapon damage\nincreased.\n+60% Melee Damage",
+        "category": "Aura",
+        "rankZeroDrain": 4,
+        "totalRanks": 5,
+        "polarity": "Madurai",
+        "rarity": "Rare",
+        "image": "SteelCharge.png"
+    },
+    {
+        "name": "Streamline",
+        "description": "+30% Ability Efficiency",
+        "category": "Warframe",
+        "rankZeroDrain": 4,
+        "totalRanks": 5,
+        "polarity": "Naramon",
+        "rarity": "Rare",
+        "image": "Streamline.webp"
+    },
+    {
+        "name": "Umbral Intensify",
+        "description": "+44% Ability Strength\n+11% Tau Resistance\nEnhance mods in this set.",
+        "category": "Warframe",
+        "rankZeroDrain": 6,
+        "totalRanks": 10,
+        "polarity": "Umbra",
+        "rarity": "Legendary",
+        "image": "UmbralIntensify.webp"
+    },
+    {
+        "name": "Umbral Vitality",
+        "description": "+100% Health\n+11% Tau Resistance\nEnhance mods in this set.",
+        "category": "Warframe",
+        "rankZeroDrain": 6,
+        "totalRanks": 10,
+        "polarity": "Umbra",
+        "rarity": "Legendary",
+        "image": "UmbralVitality.png"
+    },
+    {
+        "name": "Vigorous Swap",
+        "description": "On Equip:\n+165% Damage for 3s",
+        "category": "Warframe",
+        "rankZeroDrain": 2,
+        "totalRanks": 10,
+        "polarity": "Naramon",
+        "rarity": "Rare",
+        "image": "VigorousSwap.webp"
+    }
+
+]

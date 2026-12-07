@@ -1,2 +1,56 @@
-@import "tailwindcss"
+@import "tailwindcss";
 
+:root {
+    --yellow-text: #f5e3ad;
+    --dark-yellow-text: #bea966;
+    --white-text : #efefef;
+
+    --common-text: "";
+    --uncommon-text: "";
+    --rare-text: "";
+    --legendary-text: "";
+
+    --yellow-bg: "";
+    --gray-bg: #22212a;
+    --dark-bg : #171620;
+    --dark-bg-yellow-tinge: #272427;
+
+    --border: #4c4740;
+}
+
+* {
+    color: var(--yellow-text);
+}
+
+.hovered-card {
+    width: 16.5rem;
+    height: 20rem;
+
+    border: 1px solid black;
+
+    position: absolute;
+    top: 0%;
+    left: 50%; 
+
+    opacity: 100;
+    cursor: pointer;
+    /* pointer-events: none; */
+
+    transform: translate(-50%, -30%) scaleY(1);
+    transform-origin: center;
+    transition: 
+        transform 0.15s ease-in-out,
+        opacity 0.15s ease-in-out;
+}
+
+.center-this {
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.expand-this {
+    transform-origin: center;
+    transition: transform 0.1s ease-in-out;
+    /* transition: scale 0.2s ease-in-out; */
+}
