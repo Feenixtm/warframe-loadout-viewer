@@ -61,7 +61,7 @@ const Loadout = (props) => {
 
               {/* ----- Capacity ------ */}
 							
-							<div className="flex justify-between gap-2 w-[20rem] px-1 py-1 bg-[var(--dark-bg-yellow-tinge)]" >
+							<div className="flex justify-between gap-2 w-[20rem] px-2 py-1 bg-[var(--dark-bg-yellow-tinge)]" >
 								<span className="text-[1.25rem]" style={{ color: "white" }}>CAPACITY</span>
 								{/* PLACEHOLDER VALUE */}
 								<span className="text-[1.25rem] font-bold" style={{ color: "white" }}>1/65</span>
@@ -138,8 +138,9 @@ const Loadout = (props) => {
 						{/* SELECTED MOD */}
 
 						<div className="flex flex-col gap-2 w-full min-w-[20rem]">
-              <div className="w-full bg-[var(--dark-bg-yellow-tinge)] w-full p-1">
-                <span className="text-[1.25rem]">Selected Mod: { selectedMod?.name || "N/a" }</span>
+              <div className="flex justify-between w-full bg-[var(--dark-bg-yellow-tinge)] w-full px-2 py-1">
+                <span className="text-[1.25rem]">SELECTED MOD:</span>
+                <span className="text-[1.25rem]">{ selectedMod?.name || "N/a" }</span>
               </div>
 
               <div className="h-full">

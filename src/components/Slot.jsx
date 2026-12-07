@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 
 import allMods from "../assets/json/mods.json";
+import Card from "./Card.jsx";
 
 const Slot = ({ modName, index, setSelectedMod }) => {
   const [mod, setMod] = useState(null);
@@ -91,53 +92,9 @@ const Slot = ({ modName, index, setSelectedMod }) => {
         }}
       ></div>
       
-      {/* ----- HOVER CARD SHIT ------ */}
-      <div 
-        id="first-child" 
-        className="absolute center-this expand-this w-[250px] h-[384px] opacity-100 z-40"
-        style={{ 
-          backgroundColor: "lightgreen", 
-          pointerEvents: "none", 
-          transform: "translate(-50%, -50%) scaleY(0)", 
-          backgroundImage: `url(/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}Background.webp)`
-        }}
-      >
-        <div className='absolute flex flex-col gap-1 w-[13rem] left-[50%] translate-x-[-50%] top-[15.75rem] z-30'>
-          <span className="text-[1.25rem] text-center text-[white] text-nowrap">{ mod?.name || "N/a" }</span>
-          <span className="text-[1.125rem] text-center text-[white] leading-[1.5rem]">{ mod?.description || "N/a" }</span>
-        </div>
-        
-        <span 
-          className="absolute bottom-[0.825rem] left-[50%] translate-x-[-50%] text-[white] text-[1rem] font-semibold z-30"
-        >WARFRAME</span>
-
-        <img 
-          className="absolute scale-116 top-[-0.375rem] z-20" 
-          src={`/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}FrameTop.webp`}
-        ></img>
-        
-        <img className="absolute" src={`/images/${mod?.image}`}></img>
-
-        <img 
-          className="absolute scale-118 top-[4rem] left-[-0.625rem] z-10" 
-          src={`/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}SideLight.png`}
-        ></img>
-        
-        <img 
-          className="absolute scale-118  -scale-x-100 top-[4rem] right-[-0.625rem] z-10" 
-          src={`/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}SideLight.png`}
-        ></img>
-        
-        <img 
-          className="absolute bottom-[0.75rem] left-[50%] translate-x-[-50%]" 
-          src={`/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}LowerTab.webp`}
-        ></img>
-        
-        <img 
-          className="absolute scale-120 left-[0.125rem] bottom-[-1.5rem] z-20" 
-          src={`/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}FrameBottom.webp`}
-        ></img>
-      </div>
+      {
+        mod !== null && <Card mod={mod} rarityColor={rarityColor}/>
+      }
 
     </div>
   )
