@@ -7,7 +7,7 @@
         "totalRanks": 10,
         "polarity": "Madurai",
         "rarity": "Rare",
-        "image": "BlindRage.png"
+        "image": "/mods/BlindRage.png"
     },
     {
         "name": "Catalyzing Shields",
@@ -17,7 +17,7 @@
         "totalRanks": 3,
         "polarity": "Varazin",
         "rarity": "Rare",
-        "image": "CatalyzingShields.png"
+        "image": "/mods/CatalyzingShields.png"
     },
     {
         "name": "Continuity",
@@ -27,7 +27,7 @@
         "totalRanks": 5,
         "polarity": "Madurai",
         "rarity": "Rare",
-        "image": "Continuity.png"
+        "image": "/mods/Continuity.png"
     },
     {
         "name": "Dreamer's Bond",
@@ -37,7 +37,7 @@
         "totalRanks": 5,
         "polarity": "Any",
         "rarity": "Uncommon",
-        "image": "DreamersBond.jpg"
+        "image": "/mods/DreamersBond.jpg"
     },
     {
         "name": "Equilibrium",
@@ -47,7 +47,7 @@
         "totalRanks": 10,
         "polarity": "Naramon",
         "rarity": "Uncommon",
-        "image": "Equilibrium.webp"
+        "image": "/mods/Equilibrium.webp"
     },
     {
         "name": "Fast Deflection",
@@ -57,7 +57,7 @@
         "totalRanks": 5,
         "polarity": "Varazin",
         "rarity": "Uncommon",
-        "image": "FastDeflection.png"
+        "image": "/mods/FastDeflection.png"
     },
     {
         "name": "Flow",
@@ -67,7 +67,7 @@
         "totalRanks": 5,
         "polarity": "Naramon",
         "rarity": "Rare",
-        "image": "Flow.png"
+        "image": "/mods/Flow.png"
     },
     {
         "name": "Intensify",
@@ -78,7 +78,7 @@
         "polarity": "Madurai",
         "drain": 11,
         "rarity": "Rare",
-        "image": "Intensify.png"
+        "image": "/mods/Intensify.png"
     },
     {
         "name": "Primed Continuity",
@@ -88,7 +88,7 @@
         "totalRanks": 10,
         "polarity": "Madurai",
         "rarity": "Rare",
-        "image": "Continuity.png"
+        "image": "/mods/Continuity.png"
     },
     {
         "name": "Rolling Guard",
@@ -98,7 +98,7 @@
         "totalRanks": 10,
         "polarity": "Varazin",
         "rarity": "Rare",
-        "image": "RollingGuard.webp"
+        "image": "/mods/RollingGuard.webp"
     },
     {
         "name": "Shock Trooper",
@@ -108,7 +108,7 @@
         "totalRanks": 3,
         "polarity": "Zenurik",
         "rarity": "Rare",
-        "image": "ShockTrooper.png"
+        "image": "/mods/ShockTrooper.png"
     },
     {
         "name": "Sprint Boost",
@@ -118,7 +118,7 @@
         "totalRanks": 5,
         "polarity": "Naramon",
         "rarity": "Uncommon",
-        "image": "SprintBoost.png"
+        "image": "/mods/SprintBoost.png"
     },
     {
         "name": "Steel Charge",
@@ -128,7 +128,7 @@
         "totalRanks": 5,
         "polarity": "Madurai",
         "rarity": "Rare",
-        "image": "SteelCharge.png"
+        "image": "/mods/SteelCharge.png"
     },
     {
         "name": "Streamline",
@@ -138,7 +138,7 @@
         "totalRanks": 5,
         "polarity": "Naramon",
         "rarity": "Rare",
-        "image": "Streamline.webp"
+        "image": "/mods/Streamline.webp"
     },
     {
         "name": "Umbral Intensify",
@@ -148,7 +148,7 @@
         "totalRanks": 10,
         "polarity": "Umbra",
         "rarity": "Legendary",
-        "image": "UmbralIntensify.webp"
+        "image": "/mods/UmbralIntensify.webp"
     },
     {
         "name": "Umbral Vitality",
@@ -158,7 +158,7 @@
         "totalRanks": 10,
         "polarity": "Umbra",
         "rarity": "Legendary",
-        "image": "UmbralVitality.png"
+        "image": "/mods/UmbralVitality.png"
     },
     {
         "name": "Vigorous Swap",
@@ -168,7 +168,7 @@
         "totalRanks": 10,
         "polarity": "Naramon",
         "rarity": "Rare",
-        "image": "VigorousSwap.webp"
+        "image": "/mods/VigorousSwap.webp"
     }
 
 ]
