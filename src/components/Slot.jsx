@@ -32,7 +32,7 @@ const Slot = ({ modName, index, setSelectedMod }) => {
       className="relative w-[13.5rem] h-[5.5rem] m-4 opacity-100"
       // style={{ backgroundColor: "red" }}
       onMouseEnter={(e) => {
-        e.currentTarget.querySelector("#first-child").style.backgroundColor = "red";
+        // e.currentTarget.querySelector("#first-child").style.backgroundColor = "red";
         e.currentTarget.querySelector("#first-child").style.transform = "translate(-50%, -50%) scaleY(1.0)";
       }}
       onClick={() => {setSelectedMod(mod || {})}}
@@ -68,7 +68,7 @@ const Slot = ({ modName, index, setSelectedMod }) => {
         className="absolute center-this w-[15.5rem] h-[9.5rem] opacity-33 z-0 cursor-pointer"
         // style={{ backgroundColor: "orange" }}
         onMouseLeave={(e) => {
-          e.currentTarget.parentElement.querySelector("#first-child").style.backgroundColor = "lightgreen";
+          // e.currentTarget.parentElement.querySelector("#first-child").style.backgroundColor = "lightgreen";
           e.currentTarget.parentElement.querySelector("#first-child").style.transform = "translate(-50%, -50%) scaleY(0)";
         }}
         onMouseMove={(e) => {

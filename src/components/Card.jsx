@@ -5,9 +5,9 @@ const Card = ({ mod, rarityColor }) => {
   return (
     <div
       id="first-child"
-      className="absolute center-this expand-this w-[250px] h-[356px] opacity-100 z-40"
+      className="absolute center-this expand-this w-[250px] h-[352px] opacity-100 z-40"
       style={{
-        backgroundColor: "lightgreen",
+        // backgroundColor: "lightgreen",
         pointerEvents: "none",
         transform: "translate(-50%, -50%) scaleY(0)",
         // 
@@ -21,12 +21,13 @@ const Card = ({ mod, rarityColor }) => {
         <div className='flex flex-col'>
           <span className="text-[1.25rem] text-center text-[white] text-nowrap">{mod?.name || "N/a"}</span>
 
-          {/* <span className="text-[1.0625rem] text-center text-[white] leading-[1.5rem]">{mod?.description || "N/a"}</span> */}
-          { mod?.description.split("\n").map((line, index) => {
-            return (
-              <span className="text-[1.0625rem] text-center text-[white]">{ line }</span>
-            )
-          })}
+          <div className='flex flex-col'> 
+            { mod?.description.split("\n").map((line, index) => {
+              return (
+                <span className="text-[1rem] text-center text-[white] leading-[1.25rem]">{ line }</span>
+              )
+            })}
+          </div>
         </div>
           
         <div className='flex justify-center'>
