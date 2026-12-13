@@ -14,6 +14,7 @@
     --gray-bg: #22212a;
     --dark-bg : #171620;
     --dark-bg-yellow-tinge: #272427;
+    --description-bg: #3c3320;
 
     --border: #4c4740;
 }
@@ -53,4 +54,54 @@
     transform-origin: center;
     transition: transform 0.1s ease-in-out;
     /* transition: scale 0.2s ease-in-out; */
+}
+
+.description-gradient {
+    background-image: linear-gradient(to right, transparent, #3c3320, transparent);
+}
+
+
+.warframe-img-transition {
+    transition: 
+        scale 0.2s ease-in-out,
+        opacity 0.2s ease-in-out;
+}
+
+.warframe-img-transition:hover {
+    scale: 1.15;
+}
+
+.warframe-img-hover {
+    filter: grayscale(50%);
+    border: 1px solid var(--dark-yellow-text);
+}
+
+.warframe-img-hover:hover {
+    filter: grayscale(0%);
+    border: 1px solid var(--yellow-text);
+    box-shadow: 0 0 0.5rem 0 #bea966;
+}
+
+.link-text {
+    color: var(--dark-yellow-text);
+}
+
+.link-text:hover {
+    color: var(--yellow-text);
+}
+
+.hovered-over-warframe-text {
+    position: absolute;
+    font-size: 18rem;
+    font: 800;
+    letter-spacing: -1rem;
+    color: white;
+    opacity: 0.1;
+    /* transform: scaleY(2); */
+    transform: scaleY(clamp(0.5, calc(100vw / 640px), 2));
+    transition: opacity 0.2s ease-in-out;
+}
+
+.hovered-over-warframe-text:hover {
+    transition: none;
 }

@@ -2,6 +2,8 @@
     {
         "warframe": "Chroma Prime",
         "currentLevel": 30,
+        "usesOrokinReactor": true,
+        "formasUsed": 0,
         "helminthAbility": {
             "name": "Shock",
             "slot": 1
@@ -74,6 +76,8 @@
     {
         "warframe": "Rhino",
         "currentLevel": 30,
+        "usesOrokinReactor": true,
+        "formasUsed": 0,
         "auraSlot": {
             "polarity": "Madurai",
             "modName": "Dreamer's Bond",
@@ -142,6 +146,8 @@
     {
         "warframe": "Volt Prime",
         "currentLevel": 30,
+        "usesOrokinReactor": true,
+        "formasUsed": 0,
         "auraSlot": {
             "polarity": "Madurai",
             "modName": "Steel Charge",

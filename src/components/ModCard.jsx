@@ -1,28 +1,42 @@
 import React from 'react'
+import { useState, useEffect } from 'react'
 
-const Card = ({ mod, rarityColor }) => {
-  
+const ModCard = ({ mod, slotPolarity, rarityColor, showCard }) => {
+  const [keys, setKeys] = useState([]);
+
+  useEffect(() => {
+    if (mod?.ranks?.[0]) {
+      const allKeys = Object.keys(mod?.ranks?.[0]);
+      console.log(allKeys.slice(1));
+      setKeys(allKeys.slice(1));
+    }
+  }, [])
+
   return (
     <div
-      id="first-child"
-      className="absolute center-this expand-this w-[250px] h-[352px] opacity-100 z-40"
+      id="mod-card"
+      className="absolute center-this expand-this w-[250px] h-[352px] opacity-100 z-30 pointer-events-none"
       style={{
-        // backgroundColor: "lightgreen",
         pointerEvents: "none",
-        transform: "translate(-50%, -50%) scaleY(0)",
-        // 
-        backgroundImage: `url(/images/${mod?.image})`,
+        transform: showCard === true ? "translate(-50%, -50%) scaleY(1)" : "translate(-50%, -50%) scaleY(0)",
+        backgroundImage: `url(/images${mod.image})`,
         backgroundRepeat: "no-repeat"
       }}
     >
-      {/* ----- CARD TITLE AND DESCRIPTION ----- */}
-
       <div className='absolute w-full flex flex-col items-center gap-2 pb-[0.875rem] bottom-0 ' style={{ backgroundImage: `url(/images/${mod?.rarity.toLocaleLowerCase()}/${rarityColor}Background.webp)` }}>
         <div className='flex flex-col'>
           <span className="text-[1.25rem] text-center text-[white] text-nowrap">{mod?.name || "N/a"}</span>
 
           <div className='flex flex-col'> 
-            { mod?.description.split("\n").map((line, index) => {
+            { mod?.description
+              ?.replace("{ firstPercent }", mod.ranks[mod.currentRank]?.[keys[0]] * 100)
+              ?.replace("{ secondPercent }", mod.ranks[mod.currentRank]?.[keys[1]] * 100)
+              ?.replace("{ thirdPercent }", mod.ranks[mod.currentRank]?.[keys[2]] * 100)
+              ?.replace("{ firstValue }", mod.ranks[mod.currentRank]?.[keys[0]] )
+              ?.replace("{ secondValue }", mod.ranks[mod.currentRank]?.[keys[1]] )
+              ?.replace("{ thirdValue }", mod.ranks[mod.currentRank]?.[keys[2]] )
+              .split("\n")
+              .map((line, index) => {
               return (
                 <span className="text-[1rem] text-center text-[white] leading-[1.25rem]">{ line }</span>
               )
@@ -31,11 +45,9 @@ const Card = ({ mod, rarityColor }) => {
         </div>
           
         <div className='flex justify-center'>
-          <span className='text-[white] font-semibold z-30'>WARFRAME</span>
+          <span className='text-[white] font-semibold z-30'>{ mod?.category.toLocaleUpperCase() }</span>
         </div>
       </div>
-
-      {/* ----- CARD BORDER/FRAME ----- */}
 
       <img
         className="absolute scale-116 top-[-0.375rem] z-20"
@@ -65,4 +77,4 @@ const Card = ({ mod, rarityColor }) => {
   )
 }
 
-export default Card
+export default ModCard

@@ -15,7 +15,8 @@
             "Elemental Ward",
             "Vex Armor",
             "Effigy"
-        ]
+        ],
+        "image": "ChromaPrime_Thumb.png"
     },
     {
         "name": "Rhino",
@@ -33,7 +34,8 @@
             "Iron Skin",
             "Roar",
             "Rhino Stomp"
-        ]
+        ],
+        "image": "Rhino_Thumb.png"
     },
     {
         "name": "Volt Prime",
@@ -51,6 +53,7 @@
             "Speed",
             "Electric Shield",
             "Discharge"
-        ]
+        ],
+        "image": "VoltPrime_Thumb.png"
     }
 ]
